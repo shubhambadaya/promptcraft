@@ -4,10 +4,10 @@ const PROVIDERS = {
   gemini: {
     id: "gemini", name: "Google Gemini", icon: "🔵",
     models: [
-      { id: "gemini-1.5-flash",     label: "Gemini 1.5 Flash",    input: 0.075,  output: 0.30,  badge: "DEFAULT · Fastest" },
-      { id: "gemini-1.5-flash-8b",  label: "Gemini 1.5 Flash-8B", input: 0.0375, output: 0.15,  badge: "Cheapest" },
-      { id: "gemini-1.5-pro",       label: "Gemini 1.5 Pro",      input: 1.25,   output: 5.00,  badge: "Most capable" },
-      { id: "gemini-2.0-flash-exp", label: "Gemini 2.0 Flash",    input: 0.075,  output: 0.30,  badge: "Latest" },
+      { id: "gemini-2.0-flash",          label: "Gemini 2.0 Flash",       input: 0.075,  output: 0.30,  badge: "DEFAULT · Latest" },
+      { id: "gemini-2.0-flash-lite",     label: "Gemini 2.0 Flash-Lite",  input: 0.0375, output: 0.15,  badge: "Cheapest" },
+      { id: "gemini-1.5-pro-latest",     label: "Gemini 1.5 Pro",         input: 1.25,   output: 5.00,  badge: "Most capable" },
+      { id: "gemini-1.5-flash-latest",   label: "Gemini 1.5 Flash",       input: 0.075,  output: 0.30,  badge: "Stable" },
     ],
   },
   perplexity: {
@@ -28,7 +28,7 @@ const PROVIDERS = {
 };
 
 const DEFAULT_PROVIDER = "gemini";
-const DEFAULT_MODELS = { gemini: "gemini-1.5-flash", perplexity: "llama-3.1-sonar-large-128k-online", anthropic: "claude-haiku-4-5-20251001" };
+const DEFAULT_MODELS = { gemini: "gemini-2.0-flash", perplexity: "llama-3.1-sonar-large-128k-online", anthropic: "claude-haiku-4-5-20251001" };
 
 const DOMAINS = [
   { id: "image", label: "🖼️ Image Generation", desc: "Midjourney, DALL-E, Stable Diffusion" },
@@ -61,10 +61,10 @@ function calcCost(pid, mid, inp, out) {
 }
 
 const ALL_ROWS = [
-  { pid: "gemini",     mid: "gemini-1.5-flash-8b",                icon: "🔵" },
-  { pid: "gemini",     mid: "gemini-1.5-flash",                    icon: "🔵" },
-  { pid: "gemini",     mid: "gemini-2.0-flash-exp",                icon: "🔵" },
-  { pid: "gemini",     mid: "gemini-1.5-pro",                      icon: "🔵" },
+  { pid: "gemini",     mid: "gemini-2.0-flash-lite",              icon: "🔵" },
+  { pid: "gemini",     mid: "gemini-2.0-flash",                    icon: "🔵" },
+  { pid: "gemini",     mid: "gemini-1.5-flash-latest",              icon: "🔵" },
+  { pid: "gemini",     mid: "gemini-1.5-pro-latest",               icon: "🔵" },
   { pid: "perplexity", mid: "llama-3.1-sonar-small-128k-online",   icon: "🟣" },
   { pid: "perplexity", mid: "llama-3.1-sonar-large-128k-online",   icon: "🟣" },
   { pid: "perplexity", mid: "llama-3.1-sonar-huge-128k-online",    icon: "🟣" },

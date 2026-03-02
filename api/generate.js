@@ -14,10 +14,11 @@ export const config = { runtime: "edge" };
 
 const ALLOWED_MODELS = {
   gemini: [
-    "gemini-1.5-flash",
-    "gemini-1.5-flash-8b",
-    "gemini-1.5-pro",
-    "gemini-2.0-flash-exp",
+    "gemini-2.0-flash",
+    "gemini-2.0-flash-lite",
+    "gemini-1.5-flash-latest",
+    "gemini-1.5-flash-8b-latest",
+    "gemini-1.5-pro-latest",
   ],
   perplexity: [
     "llama-3.1-sonar-small-128k-online",
